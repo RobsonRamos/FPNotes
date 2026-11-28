@@ -275,6 +275,12 @@ Functional style makes the state your code works with **explicit**, which makes 
 
 ---
 
+## 📄 License
+
+These notes are licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE). Quoted passages remain the property of their original authors (see [References](#-references)).
+
+---
+
 <div align="center">
 
 Written by [Robson Ramos](https://github.com/RobsonRamos) · Found it useful? Leave a ⭐
